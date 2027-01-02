@@ -4,7 +4,7 @@ class CiOptimizer < Formula
   desc "Find optimization opportunities in GitHub Actions workflows"
   homepage "https://github.com/shiftline-tw/ci-optimizer"
   url "https://github.com/shiftline-tw/ci-optimizer/archive/refs/tags/v0.2.0.tar.gz"
-  sha256 "73dd150fbd80b1b550fe4fe9f2d90f6fae9d413e996d1b9bf1b99ab652284211"
+  sha256 "5300de780b8e8f0f4353fb9cdeb3d19be31ee792831de998a899b964e462de02"
   license "MIT"
 
   depends_on "python@3.12"
